@@ -6,6 +6,8 @@ Hébergé sur GitHub Pages, domaine géré chez Gandi.
 ## Pages
 - `index.html` — accueil
 - `mentions-legales.html`
+- `guides/index.html` — liste des guides
+- `guides/*.html` — neuf guides qui reprennent en entier les fiches de la phase « Préparer », gratuite dans l'app. Les phases payantes ne sont pas détaillées sur le site : chaque guide se termine par un bloc court « La suite, dans l'application ». Le fond reprend les fiches de `src/content/aubea/tasks.ts` de l'app, sans rien y ajouter. Chaque nouveau guide est à déclarer dans `guides/index.html` et dans `sitemap.xml`.
 - `cgu.html` et `confidentialite.html` — copie des textes de `src/content/aubea/legalTexts.ts` de l'app (version 1.3 du 26 octobre 2026). Il n'existe pas de script de génération : ces pages sont mises à jour à la main depuis `legalTexts.ts` à chaque nouvelle version des textes.
 
 ## Mettre en ligne (une seule fois)
